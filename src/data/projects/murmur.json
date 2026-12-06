@@ -1,0 +1,101 @@
+{
+ "type": "template",
+ "seo_title": "Murmur: Webflow Template Design | The Brandle",
+ "summary": "A colourful Webflow template for research and insights agencies, with illustrated people who move as you scroll.",
+ "cover": "honey",
+ "portrait": "xdr-honey-portrait",
+ "screens": 8,
+ "cta": "Open the live preview",
+ "brief": {
+  "label": "Webflow template, research agency",
+  "heading": "The idea",
+  "paras": [
+   "Murmur is a Webflow template for qualitative research studios and insights agencies. It is built to show how a studio works, where it works and what it has learned.",
+   "Home follows a road that draws itself as you scroll, with cards and characters placed along the way. Thirteen illustrated people, built from jointed parts, wave, walk and point while you read."
+  ]
+ },
+ "answer": {
+  "label": "Approved 2026",
+  "heading": "What's inside",
+  "paras": [
+   "Fourteen pages and three CMS collections: Methods, Sectors and Insights, six items each. Services, pricing, the research network, the team and contact all have their own layouts.",
+   "The motion is native Webflow: 74 interactions you can edit in the Interactions panel, plus one small documented script. Colour, type and spacing run on 214 Variables, with modes for tablet and phone.",
+   "Webflow approved it for the Marketplace in December 2026, the first time one of our templates went through review without a single fix requested."
+  ]
+ },
+ "tags": [
+  "Template design",
+  "Webflow build",
+  "Character illustration",
+  "CMS setup"
+ ],
+ "blocks": [
+  {
+   "t": "full",
+   "img": "s1",
+   "alt": "The Murmur home page: Hear what people mean, with a crowd of illustrated people"
+  },
+  {
+   "t": "duo",
+   "a": {
+    "img": "p1",
+    "alt": "The Murmur home page on a phone"
+   },
+   "b": {
+    "img": "p2",
+    "alt": "The Murmur methods page on a phone: Six ways in"
+   }
+  },
+  {
+   "t": "mock",
+   "scene": "studio-white",
+   "alt": "Pages of the Murmur template cutting past on a desktop display in a white studio"
+  },
+  {
+   "t": "full",
+   "img": "s2",
+   "alt": "The Murmur crowd of illustrated researchers holding a megaphone and microphones"
+  },
+  {
+   "t": "duo",
+   "a": {
+    "img": "p3",
+    "alt": "The Murmur pricing page on a phone"
+   },
+   "b": {
+    "img": "p4",
+    "alt": "The Murmur contact page on a phone"
+   }
+  },
+  {
+   "t": "full",
+   "img": "s3",
+   "alt": "The Murmur services page on orange: Brief to deck"
+  },
+  {
+   "t": "full",
+   "img": "s4",
+   "alt": "The Murmur pricing page on yellow: Plain prices, with four stat cards"
+  },
+  {
+   "t": "full",
+   "img": "s5",
+   "alt": "The Murmur about page with portraits of the team around the heading"
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Research and insights agencies, 14 static pages, Methods/Sectors/Insights CMS with six items each, road drawn on scroll, 13 jointed illustrated people, 74 native interactions plus one documented script, 214 Variables with tablet and phone modes",
+   "source": "~/friday/vault/outputs/murmur-webflow-listing.md (Short and Long description, Features)"
+  },
+  {
+   "claim": "Approved by Webflow with no fixes requested, the first Brandle template to pass review without a fix round (email shown 2026-12-03)",
+   "source": "~/.claude/projects/-Users-muteebmehraj-friday/memory/murmur-template.md"
+  },
+  {
+   "claim": "Page captures",
+   "source": "https://murmur-studio-07ebb4.webflow.io (captured 2026-12-06)"
+  }
+ ],
+ "description": "A colourful Webflow template for research and insights agencies, with illustrated people who move as you scroll. Designed and built by The Brandle, a Dubai design and development studio."
+}

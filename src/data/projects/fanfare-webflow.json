@@ -1,0 +1,101 @@
+{
+ "type": "template",
+ "seo_title": "Fanfare: Webflow Template Design | The Brandle",
+ "summary": "A dark, cinematic Webflow template for brand and design studios, with a fashion film hero and 3D page transitions.",
+ "cover": "cobalt",
+ "portrait": "xdr-cobalt-portrait",
+ "screens": 8,
+ "cta": "Open the live preview",
+ "brief": {
+  "label": "Webflow template, creative studio",
+  "heading": "The idea",
+  "paras": [
+   "Fanfare is a Webflow template for brand, web and motion studios that want their site to feel like their best work. It opens on a fashion film behind a big, confident headline.",
+   "Every title arrives with a pixel wipe, and moving between pages feels like travelling through space: the old page sinks back, the new one floats in, tilted, and lands."
+  ]
+ },
+ "answer": {
+  "label": "Published 2026",
+  "heading": "What's inside",
+  "paras": [
+   "Thirteen pages, from showreel, services and studio to a journal, plus CMS collections for projects and articles. A lens section shows the work, and the footer changes its colours every time you scroll back to it.",
+   "Buttons are glass pills, built as one component with five variants. Number counters, a scroll-reactive marquee and magnetic buttons finish the motion, and the buyer can choose between two preloaders.",
+   "It is our second Webflow template on the Marketplace, after Tideline."
+  ]
+ },
+ "tags": [
+  "Template design",
+  "Webflow build",
+  "Motion design",
+  "CMS setup"
+ ],
+ "blocks": [
+  {
+   "t": "full",
+   "img": "s1",
+   "alt": "The Fanfare home page: We make brands impossible to ignore, over a fashion film"
+  },
+  {
+   "t": "duo",
+   "a": {
+    "img": "p1",
+    "alt": "The Fanfare home page on a phone"
+   },
+   "b": {
+    "img": "p2",
+    "alt": "The Fanfare work page on a phone"
+   }
+  },
+  {
+   "t": "mock",
+   "scene": "studio-white",
+   "alt": "Pages of the Fanfare Webflow template cutting past on a desktop display in a white studio"
+  },
+  {
+   "t": "full",
+   "img": "s2",
+   "alt": "The Fanfare showreel section with a glowing card on blue"
+  },
+  {
+   "t": "duo",
+   "a": {
+    "img": "p3",
+    "alt": "The Halo Audio case study on a phone"
+   },
+   "b": {
+    "img": "p4",
+    "alt": "The Fanfare studio page on a phone"
+   }
+  },
+  {
+   "t": "full",
+   "img": "s3",
+   "alt": "The Brand identity service on the Fanfare home page"
+  },
+  {
+   "t": "full",
+   "img": "s4",
+   "alt": "The Halo Audio case study page in the Fanfare template"
+  },
+  {
+   "t": "full",
+   "img": "s5",
+   "alt": "The Fanfare studio page: Twenty-two people in a Lisbon loft"
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Creative-studio template, 13 pages, CMS with projects and articles, components with variants, pixel wipe on titles, lens section, footer that switches theme on re-entry, glass pill buttons (Button component, five variants), two preloader options, 3D 'in space' page transition, odometer counters, scroll-reactive marquee, magnetic buttons, fashion film hero",
+   "source": "~/.claude/projects/-Users-muteebmehraj-friday/memory/fanfare-template.md; ~/friday/vault/outputs/fanfare-submission-gate-2026-11-14.md (row 11)"
+  },
+  {
+   "claim": "Published on the Webflow Marketplace (listing dated 2026-11-18, shown by the owner 2026-12-06); second after Tideline",
+   "source": "Owner's Webflow Marketplace dashboard screenshot, 2026-12-06; https://webflow.com/templates/html/fanfare-website-template"
+  },
+  {
+   "claim": "Page captures",
+   "source": "https://fanfare-ee1948.webflow.io (captured 2026-12-06)"
+  }
+ ],
+ "description": "A dark, cinematic Webflow template for brand and design studios, with a fashion film hero and 3D page transitions. Designed and built by The Brandle, a Dubai design and development studio."
+}

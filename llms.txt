@@ -55,6 +55,8 @@ Founded 2019. Studio hours Monday to Saturday, 10:00 to 18:00 Dubai time. hello@
 - [Rotonda](https://www.thebrandle.com/projects/rotonda/): Framer template
 - [Sunwise](https://www.thebrandle.com/projects/sunwise/): Framer template
 - [Tideline](https://www.thebrandle.com/projects/tideline/): Webflow template
+- [Murmur](https://www.thebrandle.com/projects/murmur/): Webflow template
+- [Fanfare](https://www.thebrandle.com/projects/fanfare-webflow/): Webflow template
 - [ISA Comparison](https://www.thebrandle.com/projects/isacomparison/): Comparison site
 - [Stable Rise](https://www.thebrandle.com/projects/stablerise/): Property investment
 - [Voice & Data Resale](https://www.thebrandle.com/projects/voice-and-data-resale/): Shopify store

@@ -244,6 +244,28 @@
    "colour": "#1f6fb0",
    "tablet": true,
    "alt": "Pages of SameTicket flashing by on a desktop display: the home page, price tables, city guides and deals"
+  },
+  "murmur": {
+   "type": "flash",
+   "frames": 8,
+   "scene": "studio-white-portrait",
+   "title": "Murmur",
+   "label": "Our own Webflow template",
+   "href": "/projects/murmur/",
+   "colour": "#6b4fd8",
+   "tablet": true,
+   "alt": "Pages of the Murmur template flashing by on a desktop display: illustrated people, a road drawn across the home page, methods and plain prices"
+  },
+  "fanfare-webflow": {
+   "type": "flash",
+   "frames": 8,
+   "scene": "xdr-red-portrait",
+   "title": "Fanfare",
+   "label": "Our own Webflow template",
+   "href": "/projects/fanfare-webflow/",
+   "colour": "#d9481f",
+   "tablet": true,
+   "alt": "Pages of the Fanfare Webflow template flashing by on a desktop display: a fashion film hero, a showreel, services and case studies"
   }
  },
  "films": [
