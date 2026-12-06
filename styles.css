@@ -550,3 +550,6 @@ h1, h2, h3, h4, .sheading { text-wrap: balance; }
 /* footer menus (2026-11-12): main menu, social, legal side by side */
 .footer__rt { gap: 2.5em; }
 @media (max-width: 767px) { .footer__rt { display: grid; grid-template-columns: 1fr 1fr; gap: 2em 1.5em; } .footer__rt > .flinks:first-child { grid-row: span 2; } }
+
+/* legal + "find us on" stacked in one column so the footer keeps three columns */
+.fstack { display: flex; flex-direction: column; gap: 2em; }
