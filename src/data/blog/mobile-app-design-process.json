@@ -1,0 +1,113 @@
+{
+ "slug": "mobile-app-design-process",
+ "url": "https://www.thebrandle.com/blog/mobile-app-design-process/",
+ "path": "/blog/mobile-app-design-process/",
+ "canonical": "https://www.thebrandle.com/blog/mobile-app-design-process/",
+ "lang": "en",
+ "source": "src/new_post.py",
+ "title": "Mobile App Design Process: From Idea to Launch | The Brandle",
+ "titleWithoutBrand": "Mobile App Design Process: From Idea to Launch",
+ "description": "The mobile app design process in plain steps: one clear job, user flows, wireframes, interface design, testing, handover and what the app stores expect.",
+ "h1": "The mobile app design process, step by step",
+ "headline": "Mobile App Design Process: From Idea to Launch",
+ "datePublished": "2026-12-23",
+ "dateModified": "2026-12-23",
+ "category": "Apps",
+ "tags": [
+  "Apps"
+ ],
+ "suggestedGroup": "Apps and UX",
+ "readingMinutes": 6,
+ "wordCount": 1146,
+ "wordCountFaq": 166,
+ "excerpt": "The mobile app design process in plain steps: one clear job, user flows, wireframes, interface design, testing, handover and what the app stores expect.",
+ "faq": [
+  {
+   "q": "What are the steps in the mobile app design process?",
+   "a": "Decide the app's one job, choose the smallest version worth launching, map the user flows, wireframe the screens, design the interface and its components, test a prototype with real people, then hand over to development and prepare the store listings."
+  },
+  {
+   "q": "Do I need a prototype before development?",
+   "a": "Yes, in almost every case. A tappable prototype shows where people get stuck while changes still take minutes. The same change after development costs far more."
+  },
+  {
+   "q": "Should iPhone and Android versions look the same?",
+   "a": "The brand and the main layout can match. Standard behaviour, such as going back, sharing, choosing dates and asking for permissions, should follow each platform, because that is what people are used to."
+  },
+  {
+   "q": "How long does it take to design and build an app?",
+   "a": "A focused first version is typically a few months from start to launch. Working in phases, with a fixed price for each, means you see working software well before the end."
+  }
+ ],
+ "relatedServices": [
+  {
+   "label": "UI/UX Design",
+   "href": "/services/ui-ux-design/"
+  },
+  {
+   "label": "Mobile App Development",
+   "href": "/services/mobile-app-development/"
+  },
+  {
+   "label": "Web Application Development",
+   "href": "/services/web-application-development/"
+  }
+ ],
+ "headings": [
+  {
+   "level": 2,
+   "text": "Decide the one job of the app",
+   "id": "decide-the-one-job-of-the-app"
+  },
+  {
+   "level": 2,
+   "text": "Choose the smallest version worth launching",
+   "id": "choose-the-smallest-version-worth-launching"
+  },
+  {
+   "level": 2,
+   "text": "Map the flows before you draw screens",
+   "id": "map-the-flows-before-you-draw-screens"
+  },
+  {
+   "level": 2,
+   "text": "Wireframe it, and keep it ugly",
+   "id": "wireframe-it-and-keep-it-ugly"
+  },
+  {
+   "level": 2,
+   "text": "Design the interface and a small system",
+   "id": "design-the-interface-and-a-small-system"
+  },
+  {
+   "level": 3,
+   "text": "The states people forget",
+   "id": "the-states-people-forget"
+  },
+  {
+   "level": 2,
+   "text": "Test a prototype with real people",
+   "id": "test-a-prototype-with-real-people"
+  },
+  {
+   "level": 2,
+   "text": "Hand over to development without surprises",
+   "id": "hand-over-to-development-without-surprises"
+  },
+  {
+   "level": 3,
+   "text": "What changes between iPhone, Android and the web",
+   "id": "what-changes-between-iphone-android-and-the-web"
+  },
+  {
+   "level": 2,
+   "text": "Plan for the app stores early",
+   "id": "plan-for-the-app-stores-early"
+  },
+  {
+   "level": 2,
+   "text": "Where to start",
+   "id": "where-to-start"
+  }
+ ]
+}

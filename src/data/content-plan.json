@@ -4,7 +4,8 @@
   {
    "n": 2,
    "type": "new-post",
-   "status": "todo",
+   "status": "done",
+      "published": "2026-12-23",
    "due": "2026-10-20",
    "slug": "small-business-branding",
    "title": "Small Business Branding: What You Actually Need",
@@ -45,7 +46,8 @@
   {
    "n": 15,
    "type": "new-post",
-   "status": "todo",
+   "status": "done",
+      "published": "2026-12-23",
    "due": "2026-11-12",
    "slug": "corporate-video-production-guide",
    "title": "Corporate Video Production: A Practical Guide",
@@ -84,7 +86,8 @@
   {
    "n": 16,
    "type": "new-post",
-   "status": "todo",
+   "status": "done",
+      "published": "2026-12-23",
    "due": "2026-11-12",
    "slug": "mobile-app-design-process",
    "title": "Mobile App Design Process: From Idea to Launch",

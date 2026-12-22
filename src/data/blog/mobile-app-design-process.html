@@ -1,0 +1,74 @@
+<p>The mobile app design process is mostly a way of being wrong cheaply. A bad idea costs an afternoon on paper, a week in a design file and a painful few months in code. Each step below exists to catch a mistake before it reaches the expensive stage.</p>
+<p>We follow this order on our own product too. Pawsword, our password manager for iPhone and Mac, went through all of it, including the screens we got wrong first.</p>
+<h2>Decide the one job of the app</h2>
+<p>Finish this sentence: "People open this app to..." If the answer needs an "and", you may have two apps, or one app and a feature that can wait.</p>
+<p>Then describe the person using it. Skip the made-up profile with a stock photo and a favourite coffee. Write down where they are when they open it, what they were doing a moment ago, and what they do today instead. Someone standing in a queue with one free hand needs a different app from someone at a desk.</p>
+<p>It is also the moment to ask whether you need an app at all. If people will use it twice a year, a good website is cheaper and nobody has to install anything. A <a href="/blog/progressive-web-apps/">progressive web app</a> sits somewhere in the middle.</p>
+<h2>Choose the smallest version worth launching</h2>
+<p>List every feature you want, then mark the ones the app cannot do its job without. That short list is version one. The rest is version two, and some of it will turn out to be nobody's version at all.</p>
+<p>Small does not mean rough. A first version should do one thing properly, with its errors handled and its text finished. People forgive an app for doing little. They are less patient with one that does a lot badly.</p>
+<h2>Map the flows before you draw screens</h2>
+<p>A user flow is a map of every step between opening the app and getting the job done. Draw the important ones as boxes and arrows:</p>
+<ul>
+<li><strong>First open.</strong> What can people do before you ask them to sign up? The later you ask, the better.</li>
+<li><strong>The core task.</strong> The thing they came for, in as few steps as it honestly takes.</li>
+<li><strong>Payment, if there is any.</strong> Including what happens when the card is declined.</li>
+<li><strong>Coming back.</strong> What a returning user sees, and how they get in when they have forgotten the password.</li>
+</ul>
+<p>Count the steps. Then try to remove one. This is the cheapest improvement you will ever make to the product.</p>
+<h2>Wireframe it, and keep it ugly</h2>
+<p>Wireframes are plain grey layouts that show what is on each screen and in what order. They should look unfinished on purpose. Show people a polished screen and they talk about the blue. Show them a grey one and they talk about whether it makes sense.</p>
+<p>Use real words from the start. Placeholder text hides problems, because it always fits. "Continue" and "Pay 240 dirhams now" are different buttons, and only one of them tells people what is about to happen.</p>
+<h2>Design the interface and a small system</h2>
+<p>Now the app gets its looks: type, colour, icons, spacing and the personality of the brand. Design these as reusable parts instead of one screen at a time. A button, an input, a card and a list row, each designed once, will cover a surprising share of the app.</p>
+<p>For a ten-screen app, that tidy library is all the design system you need. Bigger products need more structure, and it can grow with them.</p>
+<h3>The states people forget</h3>
+<p>Every screen has more than one version. Design all of them:</p>
+<ul>
+<li><strong>Empty.</strong> What a new user sees before there is any content. This is often the first real screen they meet.</li>
+<li><strong>Loading.</strong> What happens on slow hotel wifi.</li>
+<li><strong>Error.</strong> What went wrong and what to do next, in plain language.</li>
+<li><strong>Too much.</strong> The very long name, the hundred notifications, the text size set to extra large.</li>
+</ul>
+<p>Dark mode belongs here as well. It is a second palette with its own contrast to check, and it is far easier to plan now than to add afterwards.</p>
+<h2>Test a prototype with real people</h2>
+<p>Link the screens together into a prototype that can be tapped through on a phone. Then give it to a few people who are not on your team and do not love you.</p>
+<p>Give them a task, such as "book a table for Friday", and stay quiet. The urge to help will be strong. Every time you want to explain something, you have found a thing to fix. Write down where they stop, what they tap that is not a button, and what they say out loud.</p>
+<p>Fix the worst problems and test again. Changing a prototype takes minutes. Changing a finished app takes a meeting, and then some code.</p>
+<h2>Hand over to development without surprises</h2>
+<p>Good handover is a conversation with files attached. Developers should get organised designs, the component library, every state, exported assets and notes on how things move. It helps if they saw the wireframes weeks earlier, because they will spot the screen that is hard to build while it is still easy to change.</p>
+<h3>What changes between iPhone, Android and the web</h3>
+<p>Each platform has habits its users rely on. iPhone users expect to swipe back from the edge of the screen. Android users have a system back gesture or button that works everywhere. Date pickers, share menus and permission messages look different on each. Follow the platform for those standard parts and spend your originality on the bits that are yours.</p>
+<p>Layouts have to stretch as well, across small phones, large phones, tablets and folding ones. A web app also has to behave with a mouse and a keyboard.</p>
+<h2>Plan for the app stores early</h2>
+<p>The App Store and Google Play affect the design more than people expect. You will need an icon that reads at a tiny size, screenshots that explain the app without help, and a privacy policy with clear answers about the data you collect.</p>
+<p>Review has its own rules. If people can create an account in the app, Apple expects them to be able to delete it there too, so that screen needs designing. Permission requests need an honest reason in plain words. Leave time in the plan for review questions, because a second attempt is common.</p>
+<h2>Where to start</h2>
+<p>Write the one-sentence job, list the features and cross out half of them. Then draw the core flow on paper. If you can explain it to a friend using only that drawing, you are ready for wireframes.</p>
+<p>If you would like company, our <a href="/services/ui-ux-design/">UI/UX design service</a> covers flows, prototypes and the finished interface, and our <a href="/services/mobile-app-development/">mobile app development service</a> covers the build and the store submission. Or <a href="/contact/">tell us what the app does in one sentence</a>. If it takes three, we can work on that together.</p>
+<!-- faq -->
+<details>
+<summary>What are the steps in the mobile app design process?</summary>
+<p>Decide the app's one job, choose the smallest version worth launching, map the user flows, wireframe the screens, design the interface and its components, test a prototype with real people, then hand over to development and prepare the store listings.</p>
+</details>
+<details>
+<summary>Do I need a prototype before development?</summary>
+<p>Yes, in almost every case. A tappable prototype shows where people get stuck while changes still take minutes. The same change after development costs far more.</p>
+</details>
+<details>
+<summary>Should iPhone and Android versions look the same?</summary>
+<p>The brand and the main layout can match. Standard behaviour, such as going back, sharing, choosing dates and asking for permissions, should follow each platform, because that is what people are used to.</p>
+</details>
+<details>
+<summary>How long does it take to design and build an app?</summary>
+<p>A focused first version is typically a few months from start to launch. Working in phases, with a fixed price for each, means you see working software well before the end.</p>
+</details>
+<!-- /faq -->
+<!-- related-services -->
+<h3>Related services</h3>
+<ul>
+<li><a href="/services/ui-ux-design/">UI/UX Design</a></li>
+<li><a href="/services/mobile-app-development/">Mobile App Development</a></li>
+<li><a href="/services/web-application-development/">Web Application Development</a></li>
+</ul>
+<!-- /related-services -->

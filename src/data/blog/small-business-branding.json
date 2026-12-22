@@ -1,0 +1,98 @@
+{
+ "slug": "small-business-branding",
+ "url": "https://www.thebrandle.com/blog/small-business-branding/",
+ "path": "/blog/small-business-branding/",
+ "canonical": "https://www.thebrandle.com/blog/small-business-branding/",
+ "lang": "en",
+ "source": "src/new_post.py",
+ "title": "Small Business Branding: What You Actually Need | The Brandle",
+ "titleWithoutBrand": "Small Business Branding: What You Actually Need",
+ "description": "Small business branding without the padding: what a brand identity includes, what belongs in a brand kit, what each stage needs and what can safely wait.",
+ "h1": "Branding for a small business: what you actually need",
+ "headline": "Small Business Branding: What You Actually Need",
+ "datePublished": "2026-12-23",
+ "dateModified": "2026-12-23",
+ "category": "Branding",
+ "tags": [
+  "Branding"
+ ],
+ "suggestedGroup": "Branding",
+ "readingMinutes": 6,
+ "wordCount": 1140,
+ "wordCountFaq": 171,
+ "excerpt": "Small business branding without the padding: what a brand identity includes, what belongs in a brand kit, what each stage needs and what can safely wait.",
+ "faq": [
+  {
+   "q": "What should a small business brand kit include?",
+   "a": "Logo files in SVG, PDF and PNG with light and dark versions, colour values for screen and print, your fonts and their licences, one page of usage rules, and templates for the things your team makes most often."
+  },
+  {
+   "q": "Is a logo enough to start with?",
+   "a": "At the very beginning, nearly. Add two or three colours, one typeface and a clear sentence about what you do, then use them the same way everywhere. A full identity can wait until you have regular customers."
+  },
+  {
+   "q": "When should a small business rebrand?",
+   "a": "When the brand is getting in the way: people are surprised when they meet you, the business now sells something the name or look does not suggest, or nothing you make matches. Being tired of your own logo is not a reason."
+  },
+  {
+   "q": "Should branding or the website come first?",
+   "a": "Ideally they are designed together. The website tests the brand early, on small screens, buttons and menus, so problems are fixed before anything goes to print."
+  }
+ ],
+ "relatedServices": [
+  {
+   "label": "Brand Identity Design",
+   "href": "/services/brand-identity-design/"
+  },
+  {
+   "label": "Social Media Marketing",
+   "href": "/services/social-media-marketing/"
+  },
+  {
+   "label": "Web Design in Dubai",
+   "href": "/services/web-design-dubai/"
+  }
+ ],
+ "headings": [
+  {
+   "level": 2,
+   "text": "A logo is not a brand identity",
+   "id": "a-logo-is-not-a-brand-identity"
+  },
+  {
+   "level": 2,
+   "text": "What goes in a useful brand kit",
+   "id": "what-goes-in-a-useful-brand-kit"
+  },
+  {
+   "level": 2,
+   "text": "What you need before you open",
+   "id": "what-you-need-before-you-open"
+  },
+  {
+   "level": 2,
+   "text": "What to add once customers arrive",
+   "id": "what-to-add-once-customers-arrive"
+  },
+  {
+   "level": 2,
+   "text": "What can wait",
+   "id": "what-can-wait"
+  },
+  {
+   "level": 2,
+   "text": "Do it yourself, hire a freelancer or use a studio",
+   "id": "do-it-yourself-hire-a-freelancer-or-use-a-studio"
+  },
+  {
+   "level": 2,
+   "text": "Design the brand and the website together",
+   "id": "design-the-brand-and-the-website-together"
+  },
+  {
+   "level": 2,
+   "text": "A quick check you can do today",
+   "id": "a-quick-check-you-can-do-today"
+  }
+ ]
+}

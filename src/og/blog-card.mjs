@@ -1,6 +1,6 @@
 // Draws every blog post's art from src/og/blog-card.html + src/data/blog/cards.json into assets/blog/.
 // usage: node src/og/blog-card.mjs [slug ...]      (no slug = all posts)
-// Needs Playwright: on the studio Mac it uses the copy in ~/sameticket and Google Chrome; anywhere else
+// Needs Playwright: on the studio Mac it uses the copy in ~/.dev-browser and Google Chrome; anywhere else
 // `npm i --no-save playwright && npx playwright install chromium` first.
 // Per post:  <slug>.jpg 1600x900 (card, og fallback, the address the old site used)   <slug>-og.jpg 1200x630 (share image)
 //            <slug>-list.jpg and <slug>-hover.jpg 960x540 (listing card and its hover colourway)
@@ -8,7 +8,7 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-const MAC = '/Users/muteebmehraj/sameticket/node_modules/playwright-core/index.mjs', CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
+const MAC = '/Users/muteebmehraj/.dev-browser/node_modules/playwright-core/index.mjs', CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 const { chromium } = await import(existsSync(MAC) ? MAC : 'playwright');
 
 const here = dirname(fileURLToPath(import.meta.url));

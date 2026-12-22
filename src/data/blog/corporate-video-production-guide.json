@@ -1,0 +1,113 @@
+{
+ "slug": "corporate-video-production-guide",
+ "url": "https://www.thebrandle.com/blog/corporate-video-production-guide/",
+ "path": "/blog/corporate-video-production-guide/",
+ "canonical": "https://www.thebrandle.com/blog/corporate-video-production-guide/",
+ "lang": "en",
+ "source": "src/new_post.py",
+ "title": "Corporate Video Production: A Practical Guide | The Brandle",
+ "titleWithoutBrand": "Corporate Video Production: A Practical Guide",
+ "description": "A practical guide to corporate video production: which video to make first, what to decide before the shoot, the stages, and getting more from one day.",
+ "h1": "Corporate video production: what to plan before you film",
+ "headline": "Corporate Video Production: A Practical Guide",
+ "datePublished": "2026-12-23",
+ "dateModified": "2026-12-23",
+ "category": "Video",
+ "tags": [
+  "Video"
+ ],
+ "suggestedGroup": "Video and motion",
+ "readingMinutes": 6,
+ "wordCount": 1062,
+ "wordCountFaq": 177,
+ "excerpt": "A practical guide to corporate video production: which video to make first, what to decide before the shoot, the stages, and getting more from one day.",
+ "faq": [
+  {
+   "q": "How long should a corporate video be?",
+   "a": "As long as its one message needs and no longer. A website loop can be a few seconds, a social clip should make one point, and a sales demo can run for a few minutes because the viewer has asked to see it."
+  },
+  {
+   "q": "What type of video should a business make first?",
+   "a": "The one that answers the question you hear most often. For many businesses that is a product demo or a short interview with the person customers will deal with, rather than a brand film."
+  },
+  {
+   "q": "Can one shoot cover the website and social media?",
+   "a": "Yes, if it is planned that way. List every version before the day, frame the vertical shots separately, and capture stills and silent loops while everyone is in the room."
+  },
+  {
+   "q": "How do I stop video slowing down my website?",
+   "a": "Use a short, compressed, silent loop with a poster image, serve a smaller file to phones, keep the full film behind a play button, and load videos lower on the page only when they are needed."
+  }
+ ],
+ "relatedServices": [
+  {
+   "label": "Video Production",
+   "href": "/services/video-production/"
+  },
+  {
+   "label": "Social Media Marketing",
+   "href": "/services/social-media-marketing/"
+  },
+  {
+   "label": "Brand Identity Design",
+   "href": "/services/brand-identity-design/"
+  }
+ ],
+ "headings": [
+  {
+   "level": 2,
+   "text": "Start with the job, then choose the type of video",
+   "id": "start-with-the-job-then-choose-the-type-of-video"
+  },
+  {
+   "level": 2,
+   "text": "Which one to make first",
+   "id": "which-one-to-make-first"
+  },
+  {
+   "level": 2,
+   "text": "What to decide before you film",
+   "id": "what-to-decide-before-you-film"
+  },
+  {
+   "level": 2,
+   "text": "The production stages in plain words",
+   "id": "the-production-stages-in-plain-words"
+  },
+  {
+   "level": 3,
+   "text": "Script and storyboard",
+   "id": "script-and-storyboard"
+  },
+  {
+   "level": 3,
+   "text": "The shoot",
+   "id": "the-shoot"
+  },
+  {
+   "level": 3,
+   "text": "Edit, motion graphics and sound",
+   "id": "edit-motion-graphics-and-sound"
+  },
+  {
+   "level": 3,
+   "text": "Captions and delivery",
+   "id": "captions-and-delivery"
+  },
+  {
+   "level": 2,
+   "text": "Get more out of one shoot day",
+   "id": "get-more-out-of-one-shoot-day"
+  },
+  {
+   "level": 2,
+   "text": "Putting video on your website without slowing it down",
+   "id": "putting-video-on-your-website-without-slowing-it-down"
+  },
+  {
+   "level": 2,
+   "text": "A one-page brief you can copy",
+   "id": "a-one-page-brief-you-can-copy"
+  }
+ ]
+}
