@@ -115,14 +115,12 @@
     const end = $('.se', post);
     if (end) { end.style.setProperty('--fit', 1); for (let f = 1; f > 0.62 && end.scrollHeight > end.clientHeight + 1; f -= 0.04) end.style.setProperty('--fit', f.toFixed(2)); }
     // the story's columns overflow sideways. Lay them out in a box far wider than needed (an exact number of columns, so
-    // none get stretched), find where the last line ends, then shrink the box to exactly that many columns.
+    // none get stretched), find the column the last paragraph lands in, then shrink the box to exactly that many columns.
     const cs = getComputedStyle(body), pad = parseFloat(cs.paddingLeft), gap = parseFloat(cs.columnGap), cw = parseFloat(cs.columnWidth);
     colW = cw + gap || innerWidth * 0.8;
     body.style.width = `${pad * 2 + 60 * colW - gap}px`;
-    const left = body.getBoundingClientRect().left + pad;
-    let right = 0;
-    $$('p, li, h2, h3, summary, ul, ol, nav, aside, section', body).forEach((el) => { for (const r of el.getClientRects()) if (r.width) right = Math.max(right, r.right - left); });
-    const n = Math.max(1, Math.ceil((right + gap - 2) / colW));
+    const last = $('.psource', body);   // the last thing in the story, never split. Its offset ignores transforms, unlike a client rect
+    const n = Math.max(1, Math.round((last.offsetLeft - body.offsetLeft - pad) / colW) + 1);
     body.style.width = `${pad * 2 + n * colW - gap}px`;
   };
   // resting points: the cover, every column, the last word (x positions on the track). Scrolling settles on the nearest.
@@ -144,16 +142,17 @@
   document.fonts.ready.then(() => {
     size();
     const setX = gsap.quickSetter(track, 'x', 'px');   // the track follows the scroll directly (Lenis already smooths it)
+    const place = (s) => {
+      setX(-(s.progress * (s.end - s.start)));
+      bar.style.transform = `scaleX(${s.progress})`;
+      const x = s.progress * (s.end - s.start), at = pages.reduce((n, q, i) => (q <= x + 4 ? i : n), 0);
+      pagerN.textContent = `${at + 1} / ${pages.length}`;
+    };
     st = ScrollTrigger.create({
       trigger: post, start: 0, end: () => dist(),   // the paper's strip stays in view with the spread
-      pin: post, invalidateOnRefresh: true, onRefresh: points,
+      pin: post, invalidateOnRefresh: true, onRefresh: (s) => { points(); place(s); },   // the distance may have changed without a scroll
       snap: { snapTo: (v) => snaps.reduce((a, b) => (Math.abs(b - v) < Math.abs(a - v) ? b : a), snaps[0]), duration: { min: 0.2, max: 0.6 }, delay: 0.08, ease: 'power2.out' },
-      onUpdate: (s) => {
-        setX(-(s.progress * (s.end - s.start)));
-        bar.style.transform = `scaleX(${s.progress})`;
-        const x = s.progress * (s.end - s.start), at = pages.reduce((n, q, i) => (q <= x + 4 ? i : n), 0);
-        pagerN.textContent = `${at + 1} / ${pages.length}`;
-      },
+      onUpdate: place,
     });
     ScrollTrigger.refresh();
     points();
@@ -178,9 +177,12 @@
   }));
   // a question opening up changes how many columns there are
   $$('.pfaq details', post).forEach((d) => d.addEventListener('toggle', () => { size(); ScrollTrigger.refresh(); }));
-  // sizes are measured once, and again only when the window really changes width (a refresh can catch the layout mid-pin)
-  let rw = innerWidth, rt = 0;
-  addEventListener('resize', () => { if (innerWidth === rw) return; rw = innerWidth; clearTimeout(rt); rt = setTimeout(() => { size(); ScrollTrigger.refresh(); }, 200); });
+  // measure again when the spread changes size (a shorter window needs more columns, or the last page lands on top of the
+  // story) or a font arrives late. The spread is sized in svh, so a phone's bars sliding away do not set this off.
+  let was = '', rt = 0;
+  const again = () => { clearTimeout(rt); rt = setTimeout(() => { if (st) { size(); ScrollTrigger.refresh(); } }, 200); };
+  new ResizeObserver(() => { const now = `${spread.offsetWidth}x${spread.offsetHeight}`; if (was && now !== was) again(); was = now; }).observe(spread);
+  document.fonts.addEventListener('loadingdone', again);
 
 })();
 

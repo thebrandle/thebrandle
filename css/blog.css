@@ -164,7 +164,7 @@ body:has(.np), body:has(.nps) { background: var(--paper); }
 .psvc h3 { margin: 0 0 0.5em; font: 800 1.2em/1 var(--fd); font-stretch: 75%; text-transform: uppercase; }
 .psvc ul { margin: 0; padding-left: 1.1em; }
 .psvc a { text-decoration: underline; text-decoration-color: var(--orange); }
-.psource { margin-top: 1em; padding-top: 0.6em; border-top: var(--rule); font-size: 0.85em; }
+.psource { break-inside: avoid; margin-top: 1em; padding-top: 0.6em; border-top: var(--rule); font-size: 0.85em; }
 
 .se { padding: 1.5em 0; border-top: 3px double var(--ink); }
 .se__end { font: 800 clamp(3rem, 6vw, 5.5rem)/0.84 var(--fd); font-stretch: 75%; text-transform: uppercase; color: var(--orange); }
