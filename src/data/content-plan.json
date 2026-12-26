@@ -253,7 +253,8 @@
   {
    "n": 5,
    "type": "new-post",
-   "status": "todo",
+   "status": "done",
+      "published": "2026-12-26",
    "due": "2026-10-30",
    "slug": "saas-landing-page-design",
    "title": "SaaS Landing Page Design That Gets Sign-Ups",
@@ -296,7 +297,8 @@
   {
    "n": 19,
    "type": "new-post",
-   "status": "todo",
+   "status": "done",
+      "published": "2026-12-26",
    "due": "2026-11-12",
    "slug": "ui-ux-design-audit",
    "title": "UI/UX Design Audit: How to Find What Is Broken",
@@ -336,7 +338,8 @@
   {
    "n": 20,
    "type": "new-post",
-   "status": "todo",
+   "status": "done",
+      "published": "2026-12-26",
    "due": "2026-11-12",
    "slug": "short-form-video-for-business",
    "title": "Short-Form Video for Business: Reels and Shorts",

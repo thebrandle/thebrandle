@@ -1,0 +1,98 @@
+{
+ "slug": "saas-landing-page-design",
+ "url": "https://www.thebrandle.com/blog/saas-landing-page-design/",
+ "path": "/blog/saas-landing-page-design/",
+ "canonical": "https://www.thebrandle.com/blog/saas-landing-page-design/",
+ "lang": "en",
+ "source": "src/new_post.py",
+ "title": "SaaS Landing Page Design That Gets Sign-Ups | The Brandle",
+ "titleWithoutBrand": "SaaS Landing Page Design That Gets Sign-Ups",
+ "description": "SaaS landing page design in plain steps: choose one action, put the page in the right order, keep the form short, design for phones and measure from day one.",
+ "h1": "SaaS landing page design: what makes people sign up",
+ "headline": "SaaS Landing Page Design That Gets Sign-Ups",
+ "datePublished": "2026-12-26",
+ "dateModified": "2026-12-26",
+ "category": "SaaS",
+ "tags": [
+  "SaaS"
+ ],
+ "suggestedGroup": "Websites",
+ "readingMinutes": 5,
+ "wordCount": 1003,
+ "wordCountFaq": 158,
+ "excerpt": "SaaS landing page design in plain steps: choose one action, put the page in the right order, keep the form short, design for phones and measure from day one.",
+ "faq": [
+  {
+   "q": "What should a SaaS landing page include?",
+   "a": "A headline that states the outcome, a real product screen, proof, a short explanation of how it works, benefits, the price or next step, answers to common objections and one repeated call to action."
+  },
+  {
+   "q": "Should a SaaS page offer a free trial or a demo?",
+   "a": "Offer a trial when people can get something useful from the product on their own. Offer a demo when it is complex, expensive or bought by a team. Make one of them the main action."
+  },
+  {
+   "q": "How many fields should a sign-up form have?",
+   "a": "Only the ones the next step needs. A trial often needs just an email address. If you would do nothing different without a field, remove it."
+  },
+  {
+   "q": "Should I show prices on a SaaS landing page?",
+   "a": "Usually, yes. People look for the price early, and hiding it makes them assume the worst. If pricing depends on the customer, explain how it is worked out."
+  }
+ ],
+ "relatedServices": [
+  {
+   "label": "UI/UX Design",
+   "href": "/services/ui-ux-design/"
+  },
+  {
+   "label": "Framer Website Design",
+   "href": "/services/framer-website-design/"
+  },
+  {
+   "label": "Webflow Website Design",
+   "href": "/services/webflow-website-design/"
+  }
+ ],
+ "headings": [
+  {
+   "level": 2,
+   "text": "Start with the action",
+   "id": "start-with-the-action"
+  },
+  {
+   "level": 2,
+   "text": "The order of a page that works",
+   "id": "the-order-of-a-page-that-works"
+  },
+  {
+   "level": 2,
+   "text": "Keep the form short",
+   "id": "keep-the-form-short"
+  },
+  {
+   "level": 2,
+   "text": "Match the message that brought them",
+   "id": "match-the-message-that-brought-them"
+  },
+  {
+   "level": 2,
+   "text": "Design the phone version first",
+   "id": "design-the-phone-version-first"
+  },
+  {
+   "level": 2,
+   "text": "Measure it from day one",
+   "id": "measure-it-from-day-one"
+  },
+  {
+   "level": 2,
+   "text": "Common mistakes",
+   "id": "common-mistakes"
+  },
+  {
+   "level": 2,
+   "text": "Landing page or full website?",
+   "id": "landing-page-or-full-website"
+  }
+ ]
+}

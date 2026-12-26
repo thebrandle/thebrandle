@@ -279,5 +279,38 @@
    "tag"
   ],
   "quip": "The clock is not a designer"
+ },
+ "short-form-video-for-business": {
+  "lines": [
+   "Short videos",
+   "that work"
+  ],
+  "ground": "orange",
+  "stickers": [
+   "phone"
+  ],
+  "quip": "Twelve clips, one day"
+ },
+ "ui-ux-design-audit": {
+  "lines": [
+   "Find what",
+   "is broken"
+  ],
+  "ground": "black",
+  "stickers": [
+   "search"
+  ],
+  "quip": "Borrow a stranger's phone"
+ },
+ "saas-landing-page-design": {
+  "lines": [
+   "SaaS pages",
+   "that convert"
+  ],
+  "ground": "cream",
+  "stickers": [
+   "rocket"
+  ],
+  "quip": "One button. Same words."
  }
 }

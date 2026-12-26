@@ -1,0 +1,93 @@
+{
+ "slug": "ui-ux-design-audit",
+ "url": "https://www.thebrandle.com/blog/ui-ux-design-audit/",
+ "path": "/blog/ui-ux-design-audit/",
+ "canonical": "https://www.thebrandle.com/blog/ui-ux-design-audit/",
+ "lang": "en",
+ "source": "src/new_post.py",
+ "title": "UI/UX Design Audit: How to Find What Is Broken | The Brandle",
+ "titleWithoutBrand": "UI/UX Design Audit: How to Find What Is Broken",
+ "description": "How to run a UI/UX design audit: when you need one, seven checks to make, the evidence to use, and how to rank the fixes or decide on a full redesign.",
+ "h1": "A UI/UX design audit: how to find what is costing you users",
+ "headline": "UI/UX Design Audit: How to Find What Is Broken",
+ "datePublished": "2026-12-26",
+ "dateModified": "2026-12-26",
+ "category": "UX",
+ "tags": [
+  "UX"
+ ],
+ "suggestedGroup": "Apps and UX",
+ "readingMinutes": 5,
+ "wordCount": 1010,
+ "wordCountFaq": 173,
+ "excerpt": "How to run a UI/UX design audit: when you need one, seven checks to make, the evidence to use, and how to rank the fixes or decide on a full redesign.",
+ "faq": [
+  {
+   "q": "What is a UX audit?",
+   "a": "A structured review of a website or app that finds where people get stuck and why. It ends with a list of problems, the evidence for each one and a suggested order for fixing them."
+  },
+  {
+   "q": "How long does a UX audit take?",
+   "a": "It depends on size. A small site with a few key journeys can be checked in a few days. A large app with several types of user takes longer, mostly because of testing with real people."
+  },
+  {
+   "q": "How many people do I need for a user test?",
+   "a": "Around five people doing the same task is a practical start, and the same problems soon begin to repeat. If you have very different types of user, test a few of each."
+  },
+  {
+   "q": "Do I need a redesign after a UX audit?",
+   "a": "Often not. If the trouble sits in a few steps, fix those. A redesign makes sense when many problems share one cause, such as a structure that no longer fits or a site that does not work on phones."
+  }
+ ],
+ "relatedServices": [
+  {
+   "label": "UI/UX Design",
+   "href": "/services/ui-ux-design/"
+  },
+  {
+   "label": "Web Application Development",
+   "href": "/services/web-application-development/"
+  },
+  {
+   "label": "SEO Services",
+   "href": "/services/seo-services/"
+  }
+ ],
+ "headings": [
+  {
+   "level": 2,
+   "text": "When you need a UX audit",
+   "id": "when-you-need-a-ux-audit"
+  },
+  {
+   "level": 2,
+   "text": "Start with the journeys that matter",
+   "id": "start-with-the-journeys-that-matter"
+  },
+  {
+   "level": 2,
+   "text": "The seven checks",
+   "id": "the-seven-checks"
+  },
+  {
+   "level": 2,
+   "text": "Use evidence as well as opinions",
+   "id": "use-evidence-as-well-as-opinions"
+  },
+  {
+   "level": 2,
+   "text": "Turn findings into a list you can use",
+   "id": "turn-findings-into-a-list-you-can-use"
+  },
+  {
+   "level": 2,
+   "text": "Small fixes or a redesign?",
+   "id": "small-fixes-or-a-redesign"
+  },
+  {
+   "level": 2,
+   "text": "Do it yourself or bring someone in?",
+   "id": "do-it-yourself-or-bring-someone-in"
+  }
+ ]
+}
