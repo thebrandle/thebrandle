@@ -1,0 +1,118 @@
+{
+ "slug": "brand-guidelines-explained",
+ "url": "https://www.thebrandle.com/blog/brand-guidelines-explained/",
+ "path": "/blog/brand-guidelines-explained/",
+ "canonical": "https://www.thebrandle.com/blog/brand-guidelines-explained/",
+ "lang": "en",
+ "source": "src/new_post.py",
+ "title": "Brand Guidelines Explained: What to Include | The Brandle",
+ "titleWithoutBrand": "Brand Guidelines Explained: What to Include",
+ "description": "What brand guidelines are, who uses them and what to include: logo, colour, type, imagery and tone, plus when one page beats a full brand book.",
+ "h1": "Brand guidelines: what goes in them and why they matter",
+ "headline": "Brand Guidelines Explained: What to Include",
+ "datePublished": "2026-12-26",
+ "dateModified": "2026-12-26",
+ "category": "Branding",
+ "tags": [
+  "Branding"
+ ],
+ "suggestedGroup": "Branding",
+ "readingMinutes": 5,
+ "wordCount": 1080,
+ "wordCountFaq": 148,
+ "excerpt": "What brand guidelines are, who uses them and what to include: logo, colour, type, imagery and tone, plus when one page beats a full brand book.",
+ "faq": [
+  {
+   "q": "What should brand guidelines include?",
+   "a": "Logo versions with clear space and minimum size, colour values for screen and print, typefaces and their licences, photo and illustration style, tone of voice with examples, and a link to all the files."
+  },
+  {
+   "q": "Is a brand style guide the same as a brand book?",
+   "a": "Nearly. People use the names loosely. A style guide usually covers the practical rules, while a brand book may add the story, values and strategy behind them."
+  },
+  {
+   "q": "How long should brand guidelines be?",
+   "a": "As short as your readers need. One page is often enough for a small business. Longer documents make sense when several teams, agencies or countries produce work for the brand."
+  },
+  {
+   "q": "How often should brand guidelines be updated?",
+   "a": "Check them once or twice a year against what you really publish, and update them whenever something real changes, such as a new product line, market or channel."
+  }
+ ],
+ "relatedServices": [
+  {
+   "label": "Brand Identity Design",
+   "href": "/services/brand-identity-design/"
+  },
+  {
+   "label": "Social Media Marketing",
+   "href": "/services/social-media-marketing/"
+  },
+  {
+   "label": "UI/UX Design",
+   "href": "/services/ui-ux-design/"
+  }
+ ],
+ "headings": [
+  {
+   "level": 2,
+   "text": "Who brand guidelines are for",
+   "id": "who-brand-guidelines-are-for"
+  },
+  {
+   "level": 2,
+   "text": "The core sections of a brand style guide",
+   "id": "the-core-sections-of-a-brand-style-guide"
+  },
+  {
+   "level": 3,
+   "text": "Logo",
+   "id": "logo"
+  },
+  {
+   "level": 3,
+   "text": "Colour",
+   "id": "colour"
+  },
+  {
+   "level": 3,
+   "text": "Typography",
+   "id": "typography"
+  },
+  {
+   "level": 3,
+   "text": "Imagery",
+   "id": "imagery"
+  },
+  {
+   "level": 3,
+   "text": "Tone of voice",
+   "id": "tone-of-voice"
+  },
+  {
+   "level": 2,
+   "text": "The extras that save the most time",
+   "id": "the-extras-that-save-the-most-time"
+  },
+  {
+   "level": 2,
+   "text": "One page or a full brand book?",
+   "id": "one-page-or-a-full-brand-book"
+  },
+  {
+   "level": 2,
+   "text": "Keep the guidelines alive",
+   "id": "keep-the-guidelines-alive"
+  },
+  {
+   "level": 2,
+   "text": "How strict should they be?",
+   "id": "how-strict-should-they-be"
+  },
+  {
+   "level": 2,
+   "text": "Getting them made",
+   "id": "getting-them-made"
+  }
+ ]
+}

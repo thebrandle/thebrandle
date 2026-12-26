@@ -1,0 +1,98 @@
+{
+ "slug": "fixed-price-vs-hourly-web-design",
+ "url": "https://www.thebrandle.com/blog/fixed-price-vs-hourly-web-design/",
+ "path": "/blog/fixed-price-vs-hourly-web-design/",
+ "canonical": "https://www.thebrandle.com/blog/fixed-price-vs-hourly-web-design/",
+ "lang": "en",
+ "source": "src/new_post.py",
+ "title": "Fixed Price vs Hourly Web Design: Which Wins? | The Brandle",
+ "titleWithoutBrand": "Fixed Price vs Hourly Web Design: Which Wins?",
+ "description": "Fixed price web design, hourly rates or a monthly plan: how each works, who carries the risk, what a good quote must spell out and the red flags to spot.",
+ "h1": "Fixed price or hourly: how to pay for a website",
+ "headline": "Fixed Price vs Hourly Web Design: Which Wins?",
+ "datePublished": "2026-12-26",
+ "dateModified": "2026-12-26",
+ "category": "Pricing",
+ "tags": [
+  "Pricing"
+ ],
+ "suggestedGroup": "Websites",
+ "readingMinutes": 6,
+ "wordCount": 1082,
+ "wordCountFaq": 163,
+ "excerpt": "Fixed price web design, hourly rates or a monthly plan: how each works, who carries the risk, what a good quote must spell out and the red flags to spot.",
+ "faq": [
+  {
+   "q": "Is fixed price or hourly better for a website?",
+   "a": "Fixed price suits a website you can describe: the pages, the features and the date. Hourly suits work that cannot be scoped yet, such as research, fixing an old site or steady small improvements."
+  },
+  {
+   "q": "What happens if I want changes on a fixed-price project?",
+   "a": "Changes inside the agreed revision rounds are included. New features or pages are extra, and a good studio quotes them and waits for your approval before starting. We include two rounds of revisions at each stage."
+  },
+  {
+   "q": "What should a fixed web design quote include?",
+   "a": "The pages and features, who supplies the content, the number of revisions, what counts as a change, the timeline, the payment stages, support after launch and who owns the finished site."
+  },
+  {
+   "q": "When does a monthly retainer make sense?",
+   "a": "After launch, or for ongoing work such as maintenance, SEO or social media. Check each month what was done, and stop paying for anything you do not use."
+  }
+ ],
+ "relatedServices": [
+  {
+   "label": "Web Design in Dubai",
+   "href": "/services/web-design-dubai/"
+  },
+  {
+   "label": "Website Maintenance",
+   "href": "/services/website-maintenance/"
+  },
+  {
+   "label": "All Services",
+   "href": "/services/"
+  }
+ ],
+ "headings": [
+  {
+   "level": 2,
+   "text": "The three web design pricing models",
+   "id": "the-three-web-design-pricing-models"
+  },
+  {
+   "level": 2,
+   "text": "Who carries the risk",
+   "id": "who-carries-the-risk"
+  },
+  {
+   "level": 2,
+   "text": "What a good fixed quote spells out",
+   "id": "what-a-good-fixed-quote-spells-out"
+  },
+  {
+   "level": 2,
+   "text": "When hourly is the better fit",
+   "id": "when-hourly-is-the-better-fit"
+  },
+  {
+   "level": 2,
+   "text": "Red flags in either model",
+   "id": "red-flags-in-either-model"
+  },
+  {
+   "level": 2,
+   "text": "So how much does a website cost?",
+   "id": "so-how-much-does-a-website-cost"
+  },
+  {
+   "level": 2,
+   "text": "Why we work at a fixed price",
+   "id": "why-we-work-at-a-fixed-price"
+  },
+  {
+   "level": 2,
+   "text": "How to choose in five minutes",
+   "id": "how-to-choose-in-five-minutes"
+  }
+ ]
+}

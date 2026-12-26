@@ -246,5 +246,38 @@
    "star"
   ],
   "quip": "More than a logo"
+ },
+ "brand-guidelines-explained": {
+  "lines": [
+   "Brand",
+   "guidelines"
+  ],
+  "ground": "cream",
+  "stickers": [
+   "signpost"
+  ],
+  "quip": "Do not stretch the logo"
+ },
+ "social-media-content-for-small-business": {
+  "lines": [
+   "A social plan",
+   "you can keep"
+  ],
+  "ground": "orange",
+  "stickers": [
+   "calendar"
+  ],
+  "quip": "Survives week three"
+ },
+ "fixed-price-vs-hourly-web-design": {
+  "lines": [
+   "Fixed price",
+   "or hourly?"
+  ],
+  "ground": "black",
+  "stickers": [
+   "tag"
+  ],
+  "quip": "The clock is not a designer"
  }
 }

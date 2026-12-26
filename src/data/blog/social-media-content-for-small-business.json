@@ -1,0 +1,108 @@
+{
+ "slug": "social-media-content-for-small-business",
+ "url": "https://www.thebrandle.com/blog/social-media-content-for-small-business/",
+ "path": "/blog/social-media-content-for-small-business/",
+ "canonical": "https://www.thebrandle.com/blog/social-media-content-for-small-business/",
+ "lang": "en",
+ "source": "src/new_post.py",
+ "title": "Social Media Content for Small Businesses | The Brandle",
+ "titleWithoutBrand": "Social Media Content for Small Businesses",
+ "description": "A social media content plan for small businesses that lasts past week three: which platforms, content pillars with examples, batching and what to measure.",
+ "h1": "Social media content for a small business: a plan you can keep up",
+ "headline": "Social Media Content for Small Businesses",
+ "datePublished": "2026-12-26",
+ "dateModified": "2026-12-26",
+ "category": "Marketing",
+ "tags": [
+  "Marketing"
+ ],
+ "suggestedGroup": "Marketing and SEO",
+ "readingMinutes": 5,
+ "wordCount": 1072,
+ "wordCountFaq": 156,
+ "excerpt": "A social media content plan for small businesses that lasts past week three: which platforms, content pillars with examples, batching and what to measure.",
+ "faq": [
+  {
+   "q": "How often should a small business post on social media?",
+   "a": "As often as you can manage in a bad week. For many small teams that is two or three posts a week, kept up all year, with quick replies to comments and messages."
+  },
+  {
+   "q": "What are content pillars?",
+   "a": "Three or four themes you return to, such as customer questions, how you work, the people and the product in use. They give every post a starting point and keep the feed about something."
+  },
+  {
+   "q": "Which social media platform is best for a small business?",
+   "a": "The one your customers already use. Instagram suits visual products and places, LinkedIn suits selling to other businesses, TikTok suits people happy on camera, and Facebook still suits many local businesses."
+  },
+  {
+   "q": "How long before social media brings in customers?",
+   "a": "It varies, and nobody can promise a date. Give a steady plan three months, then judge it by messages, website visits and enquiries instead of likes."
+  }
+ ],
+ "relatedServices": [
+  {
+   "label": "Social Media Marketing",
+   "href": "/services/social-media-marketing/"
+  },
+  {
+   "label": "Digital Marketing",
+   "href": "/services/digital-marketing/"
+  },
+  {
+   "label": "Brand Identity Design",
+   "href": "/services/brand-identity-design/"
+  }
+ ],
+ "headings": [
+  {
+   "level": 2,
+   "text": "Pick one or two platforms",
+   "id": "pick-one-or-two-platforms"
+  },
+  {
+   "level": 2,
+   "text": "Choose three or four content pillars",
+   "id": "choose-three-or-four-content-pillars"
+  },
+  {
+   "level": 3,
+   "text": "For a service business",
+   "id": "for-a-service-business"
+  },
+  {
+   "level": 3,
+   "text": "For a product business",
+   "id": "for-a-product-business"
+  },
+  {
+   "level": 2,
+   "text": "Set a weekly rhythm you can keep",
+   "id": "set-a-weekly-rhythm-you-can-keep"
+  },
+  {
+   "level": 2,
+   "text": "Make it all in one session",
+   "id": "make-it-all-in-one-session"
+  },
+  {
+   "level": 2,
+   "text": "Make it look like one company",
+   "id": "make-it-look-like-one-company"
+  },
+  {
+   "level": 2,
+   "text": "Send people somewhere useful",
+   "id": "send-people-somewhere-useful"
+  },
+  {
+   "level": 2,
+   "text": "What to measure in the first three months",
+   "id": "what-to-measure-in-the-first-three-months"
+  },
+  {
+   "level": 2,
+   "text": "When to get help",
+   "id": "when-to-get-help"
+  }
+ ]
+}

@@ -127,7 +127,8 @@
   {
    "n": 3,
    "type": "new-post",
-   "status": "todo",
+   "status": "done",
+      "published": "2026-12-26",
    "due": "2026-10-23",
    "slug": "fixed-price-vs-hourly-web-design",
    "title": "Fixed Price vs Hourly Web Design: Which Wins?",
@@ -170,7 +171,8 @@
   {
    "n": 17,
    "type": "new-post",
-   "status": "todo",
+   "status": "done",
+      "published": "2026-12-26",
    "due": "2026-11-12",
    "slug": "social-media-content-for-small-business",
    "title": "Social Media Content for Small Businesses",
@@ -210,7 +212,8 @@
   {
    "n": 18,
    "type": "new-post",
-   "status": "todo",
+   "status": "done",
+      "published": "2026-12-26",
    "due": "2026-11-12",
    "slug": "brand-guidelines-explained",
    "title": "Brand Guidelines Explained: What to Include",
